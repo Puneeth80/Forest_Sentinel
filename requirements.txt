@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+pillow
+matplotlib
+numpy
+tqdm
+kagglehub
+flask
+flask-cors

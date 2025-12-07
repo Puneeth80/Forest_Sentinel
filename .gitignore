@@ -1,0 +1,15 @@
+
+# --- IGNORE LARGE DATA ---
+data/
+temp_uploads/
+outputs/
+# --- IGNORE LARGE MODELS ---
+models/
+*.pth
+*.safetensors
+# --- IGNORE SYSTEM FILES ---
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.env
